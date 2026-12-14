@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>website</title>
+  <style>
+    button{padding: 10px 14px; border-radius: 60px ; border: none;background-color:#4F46E5;color:white;font-size:1rem}
+    body{background-color:white;}
+  </style>
+</head>
+<body>
+   
+   <button id="mybutton">theme</button> 
+
+   <script>
+        const btn = document.getElementById("mybutton");
+        document.body.style.backgroundColor = "white"; 
+
+        btn.addEventListener("click", function() {
+          if(document.body.style.backgroundColor == "white"){
+             document.body.style.backgroundColor = "#181825";
+             btn.style.backgroundColor = "#C4B5FD";
+             btn.textContent = "dark";
+             btn.style.color = "black";
+          }
+           else{
+             document.body.style.backgroundColor = "white";  
+             btn.style.backgroundColor = "#4F46E5"; 
+             btn.textContent = "white";          
+             btn.style.color = "white";
+           }
+        });
+        
+        btn.addEventListener("mouseover", function() {
+           if(document.body.style.backgroundColor == "white"){
+              btn.textContent = "dark";
+           }
+           else{
+              btn.textContent = "white";
+           }
+        });
+
+        btn.addEventListener("mouseout", function() {
+           btn.textContent = "theme";
+        });
+   </script>
+</body>
+</html>   
